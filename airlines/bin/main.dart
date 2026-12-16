@@ -164,7 +164,7 @@ void viewAvailableFlights(List<Flight> flights) {
     print(AppConstants.noFlightsMessage);
   } else {
     for (var flight in flights) {
-      print(flight);
+      print(flights);
       break;
     }
   }
