@@ -334,7 +334,7 @@ void viewPassengerBookings(
 ) {
   print('\n--- View My Bookings ---');
 
-  stdout.write('Enter your email address: ');
+  stdout.write('Enter your name: ');
   String? email = stdin.readLineSync() ?? '';
 
   Passenger? passenger = passengers.firstWhere(
@@ -351,7 +351,7 @@ void viewPassengerBookings(
   );
 
   if (passenger.id == 0) {
-    print('--> [Error] No passenger found with this email.');
+    print('--> [Error] No passenger found with this name.');
     return;
   }
 
