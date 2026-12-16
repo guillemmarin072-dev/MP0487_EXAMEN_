@@ -163,8 +163,7 @@ void viewAvailableFlights(List<Flight> flights) {
   if (flights.isEmpty) {
     print(AppConstants.noFlightsMessage);
   } else {
-    for (var flights in flights) {
-      // tenia que cambiar el flight del for a flights
+    for (var flight in flights) {
       print(flights);
       break;
     }
